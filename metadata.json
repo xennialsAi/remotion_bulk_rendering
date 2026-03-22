@@ -1,0 +1,5 @@
+{
+  "name": "Opal Multi-Modal Engine",
+  "description": "A comprehensive, production-ready engine for multi-modal content processing, code analysis, and video rendering.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"]
+}
